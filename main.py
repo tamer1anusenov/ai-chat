@@ -52,7 +52,7 @@ class Message(BaseModel):
 
 class ChatRequest(BaseModel):
     messages: list[Message]
-    model: str = "tencent/hy3:free"  # или "openai/gpt-4o-mini", "anthropic/claude-3.5-sonnet"
+    model: str = "nvidia/nemotron-3-ultra-550b-a55b:free"  # или "openai/gpt-4o-mini", "anthropic/claude-3.5-sonnet"
 
 
 @app.get("/api/health")
